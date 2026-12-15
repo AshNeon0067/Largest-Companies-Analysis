@@ -1,5 +1,7 @@
 # Largest Companies Analysis & Visualization
 
+[![Validate ML Notebook](https://github.com/dInGdOnG0001/Largest-Companies-Analysis/actions/workflows/validate-notebook.yml/badge.svg)](https://github.com/dInGdOnG0001/Largest-Companies-Analysis/actions/workflows/validate-notebook.yml)
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dInGdOnG0001/Largest-Companies-Analysis/blob/main/Largest_Companies_Analysis.ipynb)
 
 End-to-end Data Science Life Cycle (DSLC) analysis and machine learning modeling across 2,001 global enterprises.
