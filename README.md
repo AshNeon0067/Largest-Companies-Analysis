@@ -10,7 +10,7 @@ End-to-end Data Science Life Cycle (DSLC) analysis, machine learning modeling, a
 
 An interactive executive summary built in Power BI Desktop using a custom **Matcha & Ink** light-mode JSON theme.
 
-![Global Companies Overview Dashboard](dashboard-overview.png)
+![Global Companies Overview Dashboard](Dashbord-Overview.png)
 
 * **KPIs:** Unified Card (new) displaying Total Revenue (`$51,703.19B`), Total Profit (`$4,499.55B`), Profit Margin (`8.70%`), and Total Companies (`2,001`).
 * **Visuals:** Top 20 Industries Treemap and a scrollable Company Financial Matrix with conditional formatting on `Profit Margin %` (terracotta for losses, forest green for profits).
